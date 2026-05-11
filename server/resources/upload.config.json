@@ -1,0 +1,1462 @@
+[
+  {
+    "_id": "6948a3a226886c9c0f684f40",
+    "name": "JPEG Image",
+    "value": "image/jpeg",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.240Z",
+    "updatedAt": "2025-12-22T01:49:22.240Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f41",
+    "name": "Pjpeg Image",
+    "value": "image/pjpeg",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f42",
+    "name": "PNG Image",
+    "value": "image/png",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f43",
+    "name": "GIF Image",
+    "value": "image/gif",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f44",
+    "name": "WebP Image",
+    "value": "image/webp",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f45",
+    "name": "AVIF Image",
+    "value": "image/avif",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f46",
+    "name": "Apng Image",
+    "value": "image/apng",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f47",
+    "name": "Bmp Image",
+    "value": "image/bmp",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f48",
+    "name": "Ms Bmp Image",
+    "value": "image/x-ms-bmp",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f49",
+    "name": "Tiff Image",
+    "value": "image/tiff",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f4a",
+    "name": "Heic Image",
+    "value": "image/heic",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f4b",
+    "name": "Heif Image",
+    "value": "image/heif",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f4c",
+    "name": "SVG Image",
+    "value": "image/svg+xml",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f4d",
+    "name": "Icon Image",
+    "value": "image/x-icon",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f4e",
+    "name": "Icon Image",
+    "value": "image/vnd.microsoft.icon",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f4f",
+    "name": "Wbmp Image",
+    "value": "image/vnd.wap.wbmp",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f50",
+    "name": "Xbitmap Image",
+    "value": "image/x-xbitmap",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f51",
+    "name": "Tga Image",
+    "value": "image/x-tga",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f52",
+    "name": "Canon Cr2 Image",
+    "value": "image/x-canon-cr2",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f53",
+    "name": "Canon Cr3 Image",
+    "value": "image/x-canon-cr3",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f54",
+    "name": "Nikon Nef Image",
+    "value": "image/x-nikon-nef",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f55",
+    "name": "Sony Arw Image",
+    "value": "image/x-sony-arw",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f56",
+    "name": "Adobe Dng Image",
+    "value": "image/x-adobe-dng",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f57",
+    "name": "Fuji Raf Image",
+    "value": "image/x-fuji-raf",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f58",
+    "name": "Panasonic Rw2 Image",
+    "value": "image/x-panasonic-rw2",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f59",
+    "name": "Olympus Orf Image",
+    "value": "image/x-olympus-orf",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f5a",
+    "name": "Pentax Pef Image",
+    "value": "image/x-pentax-pef",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f5b",
+    "name": "Sigma X3f Image",
+    "value": "image/x-sigma-x3f",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f5c",
+    "name": "Minolta Mrw Image",
+    "value": "image/x-minolta-mrw",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f5d",
+    "name": "Jp2 Image",
+    "value": "image/jp2",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f5e",
+    "name": "Jpx Image",
+    "value": "image/jpx",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f5f",
+    "name": "Jpm Image",
+    "value": "image/jpm",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f60",
+    "name": "Jxr Image",
+    "value": "image/jxr",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.241Z",
+    "updatedAt": "2025-12-22T01:49:22.241Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f61",
+    "name": "Hdr Image",
+    "value": "image/hdr",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f62",
+    "name": "Exr Image",
+    "value": "image/x-exr",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f63",
+    "name": "Portable Bitmap Image",
+    "value": "image/x-portable-bitmap",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f64",
+    "name": "Portable Graymap Image",
+    "value": "image/x-portable-graymap",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f65",
+    "name": "Portable Pixmap Image",
+    "value": "image/x-portable-pixmap",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f66",
+    "name": "Portable Anymap Image",
+    "value": "image/x-portable-anymap",
+    "type": "image",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f67",
+    "name": "MPEG Audio",
+    "value": "audio/mpeg",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f68",
+    "name": "MP4 Audio",
+    "value": "audio/mp4",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f69",
+    "name": "Aac Audio",
+    "value": "audio/aac",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f6a",
+    "name": "Ogg Audio",
+    "value": "audio/ogg",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f6b",
+    "name": "Wav Audio",
+    "value": "audio/wav",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f6c",
+    "name": "Webm Audio",
+    "value": "audio/webm",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f6d",
+    "name": "Flac Audio",
+    "value": "audio/flac",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f6e",
+    "name": "Ms Wma Audio",
+    "value": "audio/x-ms-wma",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f6f",
+    "name": "Amr Audio",
+    "value": "audio/amr",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f70",
+    "name": "Aiff Audio",
+    "value": "audio/x-aiff",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f71",
+    "name": "M4a Audio",
+    "value": "audio/x-m4a",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f72",
+    "name": "Midi Audio",
+    "value": "audio/x-midi",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f73",
+    "name": "Midi Audio",
+    "value": "audio/midi",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f74",
+    "name": "Realaudio Audio",
+    "value": "audio/x-realaudio",
+    "type": "audio",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f75",
+    "name": "MP4 Video",
+    "value": "video/mp4",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f76",
+    "name": "Webm Video",
+    "value": "video/webm",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f77",
+    "name": "Ogg Video",
+    "value": "video/ogg",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f78",
+    "name": "Msvideo Video",
+    "value": "video/x-msvideo",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f79",
+    "name": "Ms Wmv Video",
+    "value": "video/x-ms-wmv",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f7a",
+    "name": "MPEG Video",
+    "value": "video/mpeg",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f7b",
+    "name": "3gpp Video",
+    "value": "video/3gpp",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f7c",
+    "name": "3gpp2 Video",
+    "value": "video/3gpp2",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f7d",
+    "name": "Quicktime Video",
+    "value": "video/quicktime",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f7e",
+    "name": "Flv Video",
+    "value": "video/x-flv",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f7f",
+    "name": "H264 Video",
+    "value": "video/h264",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f80",
+    "name": "H265 Video",
+    "value": "video/h265",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f81",
+    "name": "Matroska Video",
+    "value": "video/x-matroska",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f82",
+    "name": "F4v Video",
+    "value": "video/x-f4v",
+    "type": "video",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f83",
+    "name": "Plain Text Text",
+    "value": "text/plain",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f84",
+    "name": "HTML Text",
+    "value": "text/html",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f85",
+    "name": "CSS Text",
+    "value": "text/css",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f86",
+    "name": "JavaScript Text",
+    "value": "text/javascript",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f87",
+    "name": "CSV Text",
+    "value": "text/csv",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f88",
+    "name": "XML Text",
+    "value": "text/xml",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f89",
+    "name": "Markdown Text",
+    "value": "text/markdown",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f8a",
+    "name": "Vtt Text",
+    "value": "text/vtt",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f8b",
+    "name": "Calendar Text",
+    "value": "text/calendar",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f8c",
+    "name": "Python Text",
+    "value": "text/x-python",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f8d",
+    "name": "C Text",
+    "value": "text/x-c",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f8e",
+    "name": "Java Source Text",
+    "value": "text/x-java-source",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f8f",
+    "name": "Shellscript Text",
+    "value": "text/x-shellscript",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f90",
+    "name": "Php Text",
+    "value": "text/x-php",
+    "type": "text",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f91",
+    "name": "JSON Application",
+    "value": "application/json",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f92",
+    "name": "Ld Application",
+    "value": "application/ld+json",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f93",
+    "name": "XML Application",
+    "value": "application/xml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f94",
+    "name": "Rss Application",
+    "value": "application/rss+xml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f95",
+    "name": "Atom Application",
+    "value": "application/atom+xml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f96",
+    "name": "Xhtml Application",
+    "value": "application/xhtml+xml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f97",
+    "name": "Yaml Application",
+    "value": "application/x-yaml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f98",
+    "name": "Toml Application",
+    "value": "application/x-toml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f99",
+    "name": "Sh Application",
+    "value": "application/x-sh",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f9a",
+    "name": "Httpd Php Application",
+    "value": "application/x-httpd-php",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f9b",
+    "name": "PDF Application",
+    "value": "application/pdf",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f9c",
+    "name": "Msword Application",
+    "value": "application/msword",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f9d",
+    "name": "Document Application",
+    "value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f9e",
+    "name": "Ms Excel Application",
+    "value": "application/vnd.ms-excel",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684f9f",
+    "name": "Sheet Application",
+    "value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa0",
+    "name": "Ms Powerpoint Application",
+    "value": "application/vnd.ms-powerpoint",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa1",
+    "name": "Presentation Application",
+    "value": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa2",
+    "name": "Rtf Application",
+    "value": "application/rtf",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa3",
+    "name": "Text Application",
+    "value": "application/vnd.oasis.opendocument.text",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa4",
+    "name": "Spreadsheet Application",
+    "value": "application/vnd.oasis.opendocument.spreadsheet",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa5",
+    "name": "Presentation Application",
+    "value": "application/vnd.oasis.opendocument.presentation",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa6",
+    "name": "ZIP Application",
+    "value": "application/zip",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa7",
+    "name": "7z Compressed Application",
+    "value": "application/x-7z-compressed",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa8",
+    "name": "Rar Compressed Application",
+    "value": "application/x-rar-compressed",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fa9",
+    "name": "Tar Application",
+    "value": "application/x-tar",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684faa",
+    "name": "Gzip Application",
+    "value": "application/gzip",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fab",
+    "name": "Bzip2 Application",
+    "value": "application/x-bzip2",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fac",
+    "name": "Xz Application",
+    "value": "application/x-xz",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fad",
+    "name": "Installer+xml Application",
+    "value": "application/vnd.apple.installer+xml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fae",
+    "name": "Package Archive Application",
+    "value": "application/vnd.android.package-archive",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684faf",
+    "name": "Deb Application",
+    "value": "application/x-deb",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb0",
+    "name": "Iso9660 Image Application",
+    "value": "application/x-iso9660-image",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb1",
+    "name": "Otf Font",
+    "value": "font/otf",
+    "type": "font",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb2",
+    "name": "Ttf Font",
+    "value": "font/ttf",
+    "type": "font",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb3",
+    "name": "Woff Font",
+    "value": "font/woff",
+    "type": "font",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb4",
+    "name": "Woff2 Font",
+    "value": "font/woff2",
+    "type": "font",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb5",
+    "name": "Ms Fontobject Application",
+    "value": "application/vnd.ms-fontobject",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb6",
+    "name": "Font Application",
+    "value": "application/font-sfnt",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb7",
+    "name": "Font Application",
+    "value": "application/font-woff",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb8",
+    "name": "JavaScript Application",
+    "value": "application/javascript",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fb9",
+    "name": "TypeScript Application",
+    "value": "application/typescript",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fba",
+    "name": "Python Code Application",
+    "value": "application/x-python-code",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.242Z",
+    "updatedAt": "2025-12-22T01:49:22.242Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fbb",
+    "name": "Ruby Application",
+    "value": "application/x-ruby",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fbc",
+    "name": "Perl Application",
+    "value": "application/x-perl",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fbd",
+    "name": "Java Archive Application",
+    "value": "application/x-java-archive",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fbe",
+    "name": "Csh Application",
+    "value": "application/x-csh",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fbf",
+    "name": "Executable Application",
+    "value": "application/x-executable",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc0",
+    "name": "Msdownload Application",
+    "value": "application/x-msdownload",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc1",
+    "name": "Binary Application",
+    "value": "application/octet-stream",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc2",
+    "name": "Form Data Multipart",
+    "value": "multipart/form-data",
+    "type": "multipart",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc3",
+    "name": "Alternative Multipart",
+    "value": "multipart/alternative",
+    "type": "multipart",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc4",
+    "name": "Mixed Multipart",
+    "value": "multipart/mixed",
+    "type": "multipart",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc5",
+    "name": "Related Multipart",
+    "value": "multipart/related",
+    "type": "multipart",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc6",
+    "name": "Www Form Urlencoded Application",
+    "value": "application/x-www-form-urlencoded",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc7",
+    "name": "Pkcs12 Application",
+    "value": "application/x-pkcs12",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc8",
+    "name": "Pkcs8 Application",
+    "value": "application/pkcs8",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fc9",
+    "name": "Pkcs10 Application",
+    "value": "application/pkcs10",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fca",
+    "name": "Pem File Application",
+    "value": "application/x-pem-file",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fcb",
+    "name": "X509 Ca Cert Application",
+    "value": "application/x-x509-ca-cert",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fcc",
+    "name": "Kml+xml Application",
+    "value": "application/vnd.google-earth.kml+xml",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fcd",
+    "name": "Kmz Application",
+    "value": "application/vnd.google-earth.kmz",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fce",
+    "name": "Api+json Application",
+    "value": "application/vnd.api+json",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fcf",
+    "name": "Protobuf Application",
+    "value": "application/x-protobuf",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fd0",
+    "name": "Silverlight App Application",
+    "value": "application/x-silverlight-app",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  },
+  {
+    "_id": "6948a3a226886c9c0f684fd1",
+    "name": "Shockwave Flash Application",
+    "value": "application/x-shockwave-flash",
+    "type": "application",
+    "enabled": true,
+    "__v": 0,
+    "createdAt": "2025-12-22T01:49:22.243Z",
+    "updatedAt": "2025-12-22T01:49:22.243Z"
+  }
+]

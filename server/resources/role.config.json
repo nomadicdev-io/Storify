@@ -1,0 +1,75 @@
+[
+    {
+        "name": "Admin",
+        "value": "admin",
+        "description": "Admin role",
+        "enabled": true
+    },
+    {
+        "name": "Manager",
+        "value": "manager",
+        "description": "Manager role",
+        "enabled": true
+    },
+    {
+        "name": "HR",
+        "value": "hr",
+        "description": "HR role",
+        "enabled": true
+    },
+    {
+        "name": "Employee",
+        "value": "employee",
+        "description": "Employee role",
+        "enabled": true
+    },
+    {
+        "name": "Developer",
+        "value": "developer",
+        "description": "Developer role",
+        "enabled": true
+    },
+    {
+        "name": "Technician",
+        "value": "technician",
+        "description": "Technician role",
+        "enabled": true
+    },
+    {
+        "name": "Prequirement",
+        "value": "prerequirement",
+        "description": "Prequirement role",
+        "enabled": true
+    },
+    {
+        "name": "Estimator",
+        "value": "estimator",
+        "description": "Estimator role",
+        "enabled": true
+    },
+    {
+        "name": "Service Manager",
+        "value": "service-manager",
+        "description": "Service Manager role",
+        "enabled": true
+    },
+    {
+        "name": "Business Development",
+        "value": "business-development",
+        "description": "Business Development role",
+        "enabled": true
+    },
+    {
+        "name": "Tester",
+        "value": "tester",
+        "description": "Tester Role",
+        "enabled": true
+    },
+    {
+        "_id": "695460243f6f41ff1c7eca03",
+        "name": "Developer Test",
+        "value": "developer-test",
+        "description": "Development Testing Role",
+        "enabled": true
+    }
+]

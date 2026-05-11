@@ -1,0 +1,763 @@
+[
+    {
+      "name": "Pacific/Midway",
+      "offset": "-11:00",
+      "description": "Midway Island, Samoa"
+    },
+    {
+      "name": "Pacific/Honolulu",
+      "offset": "-10:00",
+      "description": "Hawaii"
+    },
+    {
+      "name": "America/Anchorage",
+      "offset": "-09:00",
+      "description": "Alaska"
+    },
+    {
+      "name": "America/Los_Angeles",
+      "offset": "-08:00",
+      "description": "Pacific Time (US & Canada)"
+    },
+    {
+      "name": "America/Denver",
+      "offset": "-07:00",
+      "description": "Mountain Time (US & Canada)"
+    },
+    {
+      "name": "America/Chicago",
+      "offset": "-06:00",
+      "description": "Central Time (US & Canada)"
+    },
+    {
+      "name": "America/New_York",
+      "offset": "-05:00",
+      "description": "Eastern Time (US & Canada)"
+    },
+    {
+      "name": "America/Caracas",
+      "offset": "-04:00",
+      "description": "Caracas, La Paz"
+    },
+    {
+      "name": "America/Argentina/Buenos_Aires",
+      "offset": "-03:00",
+      "description": "Buenos Aires, Georgetown"
+    },
+    {
+      "name": "America/Sao_Paulo",
+      "offset": "-03:00",
+      "description": "Brasilia"
+    },
+    {
+      "name": "Atlantic/South_Georgia",
+      "offset": "-02:00",
+      "description": "Mid-Atlantic"
+    },
+    {
+      "name": "Atlantic/Azores",
+      "offset": "-01:00",
+      "description": "Azores"
+    },
+    {
+      "name": "Europe/London",
+      "offset": "+00:00",
+      "description": "Greenwich Mean Time : Dublin, Edinburgh, Lisbon, London"
+    },
+    {
+      "name": "Europe/Paris",
+      "offset": "+01:00",
+      "description": "Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna"
+    },
+    {
+      "name": "Europe/Athens",
+      "offset": "+02:00",
+      "description": "Athens, Bucharest, Istanbul"
+    },
+    {
+      "name": "Europe/Moscow",
+      "offset": "+03:00",
+      "description": "Baghdad, Kuwait, Riyadh, Moscow"
+    },
+    {
+      "name": "Asia/Dubai",
+      "offset": "+04:00",
+      "description": "Abu Dhabi, Muscat"
+    },
+    {
+      "name": "Asia/Karachi",
+      "offset": "+05:00",
+      "description": "Islamabad, Karachi, Tashkent"
+    },
+    {
+      "name": "Asia/Kolkata",
+      "offset": "+05:30",
+      "description": "Chennai, Mumbai, New Delhi"
+    },
+    {
+      "name": "Asia/Kathmandu",
+      "offset": "+05:45",
+      "description": "Kathmandu"
+    },
+    {
+      "name": "Asia/Dhaka",
+      "offset": "+06:00",
+      "description": "Almaty, Dhaka"
+    },
+    {
+      "name": "Asia/Bangkok",
+      "offset": "+07:00",
+      "description": "Bangkok, Hanoi, Jakarta"
+    },
+    {
+      "name": "Asia/Shanghai",
+      "offset": "+08:00",
+      "description": "Beijing, Chongqing, Hong Kong, Urumqi"
+    },
+    {
+      "name": "Asia/Tokyo",
+      "offset": "+09:00",
+      "description": "Osaka, Sapporo, Tokyo"
+    },
+    {
+      "name": "Australia/Adelaide",
+      "offset": "+09:30",
+      "description": "Adelaide"
+    },
+    {
+      "name": "Australia/Sydney",
+      "offset": "+10:00",
+      "description": "Eastern Australia, Guam, Vladivostok"
+    },
+    {
+      "name": "Asia/Magadan",
+      "offset": "+11:00",
+      "description": "Magadan, Solomon Islands, New Caledonia"
+    },
+    {
+      "name": "Pacific/Auckland",
+      "offset": "+12:00",
+      "description": "Auckland, Wellington, Fiji, Kamchatka"
+    },
+    {
+      "name": "Pacific/Tongatapu",
+      "offset": "+13:00",
+      "description": "Nuku'alofa"
+    },
+    {
+      "name": "Pacific/Kiritimati",
+      "offset": "+14:00",
+      "description": "Kiritimati"
+    },
+    {
+      "name": "America/Phoenix",
+      "offset": "-07:00",
+      "description": "Arizona"
+    },
+    {
+      "name": "America/Indiana/Indianapolis",
+      "offset": "-05:00",
+      "description": "Indiana (East)"
+    },
+    {
+      "name": "America/St_Johns",
+      "offset": "-03:30",
+      "description": "Newfoundland"
+    },
+    {
+      "name": "America/Mexico_City",
+      "offset": "-06:00",
+      "description": "Guadalajara, Mexico City, Monterrey"
+    },
+    {
+      "name": "America/Santiago",
+      "offset": "-03:00",
+      "description": "Santiago"
+    },
+    {
+      "name": "America/Lima",
+      "offset": "-05:00",
+      "description": "Bogota, Lima, Quito"
+    },
+    {
+      "name": "America/Montevideo",
+      "offset": "-03:00",
+      "description": "Montevideo"
+    },
+    {
+      "name": "America/Halifax",
+      "offset": "-04:00",
+      "description": "Atlantic Time (Canada)"
+    },
+    {
+      "name": "America/Manaus",
+      "offset": "-04:00",
+      "description": "Manaus"
+    },
+    {
+      "name": "America/La_Paz",
+      "offset": "-04:00",
+      "description": "La Paz"
+    },
+    {
+      "name": "America/Bogota",
+      "offset": "-05:00",
+      "description": "Bogota"
+    },
+    {
+      "name": "America/Guayaquil",
+      "offset": "-05:00",
+      "description": "Guayaquil"
+    },
+    {
+      "name": "America/Asuncion",
+      "offset": "-03:00",
+      "description": "Asuncion"
+    },
+    {
+      "name": "America/Cayenne",
+      "offset": "-03:00",
+      "description": "Cayenne"
+    },
+    {
+      "name": "America/Fortaleza",
+      "offset": "-03:00",
+      "description": "Fortaleza"
+    },
+    {
+      "name": "America/Recife",
+      "offset": "-03:00",
+      "description": "Recife"
+    },
+    {
+      "name": "America/Bahia",
+      "offset": "-03:00",
+      "description": "Salvador"
+    },
+    {
+      "name": "America/Campo_Grande",
+      "offset": "-04:00",
+      "description": "Campo Grande"
+    },
+    {
+      "name": "America/Cuiaba",
+      "offset": "-04:00",
+      "description": "Cuiaba"
+    },
+    {
+      "name": "America/Porto_Velho",
+      "offset": "-04:00",
+      "description": "Porto Velho"
+    },
+    {
+      "name": "America/Rio_Branco",
+      "offset": "-05:00",
+      "description": "Rio Branco"
+    },
+    {
+      "name": "America/Noronha",
+      "offset": "-02:00",
+      "description": "Fernando de Noronha"
+    },
+    {
+      "name": "Europe/Berlin",
+      "offset": "+01:00",
+      "description": "Berlin"
+    },
+    {
+      "name": "Europe/Madrid",
+      "offset": "+01:00",
+      "description": "Madrid"
+    },
+    {
+      "name": "Europe/Rome",
+      "offset": "+01:00",
+      "description": "Rome"
+    },
+    {
+      "name": "Europe/Amsterdam",
+      "offset": "+01:00",
+      "description": "Amsterdam"
+    },
+    {
+      "name": "Europe/Brussels",
+      "offset": "+01:00",
+      "description": "Brussels"
+    },
+    {
+      "name": "Europe/Vienna",
+      "offset": "+01:00",
+      "description": "Vienna"
+    },
+    {
+      "name": "Europe/Zurich",
+      "offset": "+01:00",
+      "description": "Zurich"
+    },
+    {
+      "name": "Europe/Prague",
+      "offset": "+01:00",
+      "description": "Prague"
+    },
+    {
+      "name": "Europe/Warsaw",
+      "offset": "+01:00",
+      "description": "Warsaw"
+    },
+    {
+      "name": "Europe/Budapest",
+      "offset": "+01:00",
+      "description": "Budapest"
+    },
+    {
+      "name": "Europe/Copenhagen",
+      "offset": "+01:00",
+      "description": "Copenhagen"
+    },
+    {
+      "name": "Europe/Stockholm",
+      "offset": "+01:00",
+      "description": "Stockholm"
+    },
+    {
+      "name": "Europe/Oslo",
+      "offset": "+01:00",
+      "description": "Oslo"
+    },
+    {
+      "name": "Europe/Helsinki",
+      "offset": "+02:00",
+      "description": "Helsinki"
+    },
+    {
+      "name": "Europe/Kiev",
+      "offset": "+02:00",
+      "description": "Kiev"
+    },
+    {
+      "name": "Europe/Bucharest",
+      "offset": "+02:00",
+      "description": "Bucharest"
+    },
+    {
+      "name": "Europe/Sofia",
+      "offset": "+02:00",
+      "description": "Sofia"
+    },
+    {
+      "name": "Europe/Istanbul",
+      "offset": "+03:00",
+      "description": "Istanbul"
+    },
+    {
+      "name": "Asia/Tehran",
+      "offset": "+03:30",
+      "description": "Tehran"
+    },
+    {
+      "name": "Asia/Kuwait",
+      "offset": "+03:00",
+      "description": "Kuwait"
+    },
+    {
+      "name": "Asia/Riyadh",
+      "offset": "+03:00",
+      "description": "Riyadh"
+    },
+    {
+      "name": "Asia/Bahrain",
+      "offset": "+03:00",
+      "description": "Bahrain"
+    },
+    {
+      "name": "Asia/Qatar",
+      "offset": "+03:00",
+      "description": "Qatar"
+    },
+    {
+      "name": "Asia/Aden",
+      "offset": "+03:00",
+      "description": "Aden"
+    },
+    {
+      "name": "Asia/Muscat",
+      "offset": "+04:00",
+      "description": "Muscat"
+    },
+    {
+      "name": "Asia/Baku",
+      "offset": "+04:00",
+      "description": "Baku"
+    },
+    {
+      "name": "Asia/Tbilisi",
+      "offset": "+04:00",
+      "description": "Tbilisi"
+    },
+    {
+      "name": "Asia/Yerevan",
+      "offset": "+04:00",
+      "description": "Yerevan"
+    },
+    {
+      "name": "Asia/Kabul",
+      "offset": "+04:30",
+      "description": "Kabul"
+    },
+    {
+      "name": "Asia/Yekaterinburg",
+      "offset": "+05:00",
+      "description": "Yekaterinburg"
+    },
+    {
+      "name": "Asia/Tashkent",
+      "offset": "+05:00",
+      "description": "Tashkent"
+    },
+    {
+      "name": "Asia/Colombo",
+      "offset": "+05:30",
+      "description": "Colombo"
+    },
+    {
+      "name": "Asia/Novosibirsk",
+      "offset": "+06:00",
+      "description": "Novosibirsk"
+    },
+    {
+      "name": "Asia/Almaty",
+      "offset": "+06:00",
+      "description": "Almaty"
+    },
+    {
+      "name": "Asia/Bishkek",
+      "offset": "+06:00",
+      "description": "Bishkek"
+    },
+    {
+      "name": "Asia/Dushanbe",
+      "offset": "+05:00",
+      "description": "Dushanbe"
+    },
+    {
+      "name": "Asia/Ashgabat",
+      "offset": "+05:00",
+      "description": "Ashgabat"
+    },
+    {
+      "name": "Asia/Krasnoyarsk",
+      "offset": "+07:00",
+      "description": "Krasnoyarsk"
+    },
+    {
+      "name": "Asia/Urumqi",
+      "offset": "+06:00",
+      "description": "Urumqi"
+    },
+    {
+      "name": "Asia/Hong_Kong",
+      "offset": "+08:00",
+      "description": "Hong Kong"
+    },
+    {
+      "name": "Asia/Singapore",
+      "offset": "+08:00",
+      "description": "Singapore"
+    },
+    {
+      "name": "Asia/Taipei",
+      "offset": "+08:00",
+      "description": "Taipei"
+    },
+    {
+      "name": "Asia/Manila",
+      "offset": "+08:00",
+      "description": "Manila"
+    },
+    {
+      "name": "Asia/Kuala_Lumpur",
+      "offset": "+08:00",
+      "description": "Kuala Lumpur"
+    },
+    {
+      "name": "Asia/Jakarta",
+      "offset": "+07:00",
+      "description": "Jakarta"
+    },
+    {
+      "name": "Asia/Makassar",
+      "offset": "+08:00",
+      "description": "Makassar"
+    },
+    {
+      "name": "Asia/Jayapura",
+      "offset": "+09:00",
+      "description": "Jayapura"
+    },
+    {
+      "name": "Asia/Seoul",
+      "offset": "+09:00",
+      "description": "Seoul"
+    },
+    {
+      "name": "Asia/Pyongyang",
+      "offset": "+09:00",
+      "description": "Pyongyang"
+    },
+    {
+      "name": "Asia/Irkutsk",
+      "offset": "+08:00",
+      "description": "Irkutsk"
+    },
+    {
+      "name": "Asia/Yakutsk",
+      "offset": "+09:00",
+      "description": "Yakutsk"
+    },
+    {
+      "name": "Asia/Vladivostok",
+      "offset": "+10:00",
+      "description": "Vladivostok"
+    },
+    {
+      "name": "Asia/Sakhalin",
+      "offset": "+11:00",
+      "description": "Sakhalin"
+    },
+    {
+      "name": "Asia/Kamchatka",
+      "offset": "+12:00",
+      "description": "Kamchatka"
+    },
+    {
+      "name": "Asia/Anadyr",
+      "offset": "+12:00",
+      "description": "Anadyr"
+    },
+    {
+      "name": "Australia/Perth",
+      "offset": "+08:00",
+      "description": "Perth"
+    },
+    {
+      "name": "Australia/Darwin",
+      "offset": "+09:30",
+      "description": "Darwin"
+    },
+    {
+      "name": "Australia/Brisbane",
+      "offset": "+10:00",
+      "description": "Brisbane"
+    },
+    {
+      "name": "Australia/Melbourne",
+      "offset": "+10:00",
+      "description": "Melbourne"
+    },
+    {
+      "name": "Australia/Hobart",
+      "offset": "+10:00",
+      "description": "Hobart"
+    },
+    {
+      "name": "Australia/Lord_Howe",
+      "offset": "+10:30",
+      "description": "Lord Howe Island"
+    },
+    {
+      "name": "Pacific/Guam",
+      "offset": "+10:00",
+      "description": "Guam"
+    },
+    {
+      "name": "Pacific/Port_Moresby",
+      "offset": "+10:00",
+      "description": "Port Moresby"
+    },
+    {
+      "name": "Pacific/Noumea",
+      "offset": "+11:00",
+      "description": "Noumea"
+    },
+    {
+      "name": "Pacific/Norfolk",
+      "offset": "+11:00",
+      "description": "Norfolk Island"
+    },
+    {
+      "name": "Pacific/Fiji",
+      "offset": "+12:00",
+      "description": "Fiji"
+    },
+    {
+      "name": "Pacific/Chatham",
+      "offset": "+12:45",
+      "description": "Chatham Islands"
+    },
+    {
+      "name": "Pacific/Enderbury",
+      "offset": "+13:00",
+      "description": "Enderbury"
+    },
+    {
+      "name": "Pacific/Apia",
+      "offset": "+13:00",
+      "description": "Apia"
+    },
+    {
+      "name": "Pacific/Niue",
+      "offset": "-11:00",
+      "description": "Niue"
+    },
+    {
+      "name": "Pacific/Pago_Pago",
+      "offset": "-11:00",
+      "description": "Pago Pago"
+    },
+    {
+      "name": "Pacific/Rarotonga",
+      "offset": "-10:00",
+      "description": "Rarotonga"
+    },
+    {
+      "name": "Pacific/Tahiti",
+      "offset": "-10:00",
+      "description": "Tahiti"
+    },
+    {
+      "name": "Pacific/Marquesas",
+      "offset": "-09:30",
+      "description": "Marquesas"
+    },
+    {
+      "name": "Pacific/Gambier",
+      "offset": "-09:00",
+      "description": "Gambier"
+    },
+    {
+      "name": "Pacific/Pitcairn",
+      "offset": "-08:00",
+      "description": "Pitcairn"
+    },
+    {
+      "name": "Pacific/Easter",
+      "offset": "-06:00",
+      "description": "Easter Island"
+    },
+    {
+      "name": "Pacific/Galapagos",
+      "offset": "-06:00",
+      "description": "Galapagos"
+    },
+    {
+      "name": "Atlantic/Reykjavik",
+      "offset": "+00:00",
+      "description": "Reykjavik"
+    },
+    {
+      "name": "Atlantic/St_Helena",
+      "offset": "+00:00",
+      "description": "St. Helena"
+    },
+    {
+      "name": "Atlantic/Canary",
+      "offset": "+00:00",
+      "description": "Canary Islands"
+    },
+    {
+      "name": "Atlantic/Cape_Verde",
+      "offset": "-01:00",
+      "description": "Cape Verde"
+    },
+    {
+      "name": "Atlantic/Bermuda",
+      "offset": "-04:00",
+      "description": "Bermuda"
+    },
+    {
+      "name": "Atlantic/Stanley",
+      "offset": "-03:00",
+      "description": "Stanley"
+    },
+    {
+      "name": "Indian/Maldives",
+      "offset": "+05:00",
+      "description": "Maldives"
+    },
+    {
+      "name": "Indian/Mauritius",
+      "offset": "+04:00",
+      "description": "Mauritius"
+    },
+    {
+      "name": "Indian/Reunion",
+      "offset": "+04:00",
+      "description": "Reunion"
+    },
+    {
+      "name": "Indian/Mahe",
+      "offset": "+04:00",
+      "description": "Mahe"
+    },
+    {
+      "name": "Indian/Kerguelen",
+      "offset": "+05:00",
+      "description": "Kerguelen"
+    },
+    {
+      "name": "Indian/Chagos",
+      "offset": "+06:00",
+      "description": "Chagos"
+    },
+    {
+      "name": "Indian/Cocos",
+      "offset": "+06:30",
+      "description": "Cocos"
+    },
+    {
+      "name": "Indian/Christmas",
+      "offset": "+07:00",
+      "description": "Christmas Island"
+    },
+    {
+      "name": "Antarctica/McMurdo",
+      "offset": "+12:00",
+      "description": "McMurdo"
+    },
+    {
+      "name": "Antarctica/Casey",
+      "offset": "+08:00",
+      "description": "Casey"
+    },
+    {
+      "name": "Antarctica/Davis",
+      "offset": "+07:00",
+      "description": "Davis"
+    },
+    {
+      "name": "Antarctica/Mawson",
+      "offset": "+05:00",
+      "description": "Mawson"
+    },
+    {
+      "name": "Antarctica/Vostok",
+      "offset": "+06:00",
+      "description": "Vostok"
+    },
+    {
+      "name": "Antarctica/Rothera",
+      "offset": "-03:00",
+      "description": "Rothera"
+    },
+    {
+      "name": "Antarctica/Palmer",
+      "offset": "-03:00",
+      "description": "Palmer"
+    },
+    {
+      "name": "Antarctica/Troll",
+      "offset": "+00:00",
+      "description": "Troll"
+    }
+]
+
